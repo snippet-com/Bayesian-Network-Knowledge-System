@@ -1,0 +1,69 @@
+Flu has symptoms Fever, Cough, Headache.
+Cold has symptoms Sneezing, Runny Nose, Sore Throat.
+COVID-19 has symptoms Fever, Cough, Shortness of Breath, Loss of Taste.
+Malaria has symptoms Fever, Chills, Sweating, Headache.
+Dengue has symptoms Fever, Severe Headache, Muscle Pain, Rash.
+Typhoid has symptoms Fever, Abdominal Pain, Weakness, Loss of Appetite.
+Pneumonia has symptoms Cough, Shortness of Breath, Chest Pain, Fever.
+Chickenpox has symptoms Fever, Rash, Itchy Skin, Blisters.
+Measles has symptoms High Fever, Rash, Cough, Red Eyes.
+Tuberculosis has symptoms Persistent Cough, Weight Loss, Night Sweats, Fever.
+Bronchitis has symptoms Cough, Phlegm, Shortness of Breath, Fatigue.
+Asthma has symptoms Wheezing, Shortness of Breath, Chest Tightness, Cough.
+Hepatitis A has symptoms Jaundice, Fatigue, Abdominal Pain, Nausea.
+Hepatitis B has symptoms Jaundice, Fatigue, Abdominal Pain, Loss of Appetite.
+Urinary Tract Infection has symptoms Painful Urination, Frequent Urination, Lower Abdominal Pain, Fever.
+Migraine has symptoms Severe Headache, Nausea, Light Sensitivity, Vomiting.
+Gastroenteritis has symptoms Diarrhea, Vomiting, Abdominal Pain, Fever.
+Appendicitis has symptoms Abdominal Pain (lower right), Nausea, Fever, Loss of Appetite.
+Sinusitis has symptoms Nasal Congestion, Facial Pain/Pressure, Headache, Reduced Smell.
+Strep Throat has symptoms Sore Throat, Fever, Swollen Tonsils, Headache.
+Anemia has symptoms Fatigue, Pale Skin, Shortness of Breath, Dizziness.
+Allergic Rhinitis has symptoms Sneezing, Itchy Eyes, Runny Nose, Nasal Congestion.
+Conjunctivitis has symptoms Red Eyes, Itching, Discharge, Tearing.
+Otitis Media has symptoms Ear Pain, Fever, Hearing Loss, Irritability.
+Influenza (Flu) has symptoms Fever, Chills, Muscle Aches, Cough.
+Mononucleosis has symptoms Fatigue, Fever, Sore Throat, Swollen Lymph Nodes.
+Shingles (Herpes Zoster) has symptoms Painful Rash, Blisters, Tingling, Itching.
+Herpes Simplex (Oral) has symptoms Mouth Sores, Pain, Tingling, Fever.
+Herpes Simplex (Genital) has symptoms Genital Sores, Pain, Itching, Burning Urination.
+Inflammatory Bowel Disease (Crohn’s) has symptoms Abdominal Pain, Diarrhea, Weight Loss, Fatigue.
+Irritable Bowel Syndrome has symptoms Abdominal Pain, Bloating, Diarrhea, Constipation.
+Peptic Ulcer Disease has symptoms Abdominal Pain, Heartburn, Nausea, Vomiting.
+Gallstones has symptoms Upper Abdominal Pain, Nausea, Vomiting, Back Pain.
+Cholecystitis has symptoms Severe Abdominal Pain, Fever, Nausea, Vomiting.
+Pancreatitis has symptoms Upper Abdominal Pain, Nausea, Vomiting, Fever.
+Kidney Stones has symptoms Severe Flank Pain, Blood in Urine, Nausea, Vomiting.
+Chronic Kidney Disease has symptoms Fatigue, Swelling, Loss of Appetite, Nausea.
+Hyperthyroidism has symptoms Weight Loss, Tremors, Heat Intolerance, Palpitations.
+Hypothyroidism has symptoms Fatigue, Weight Gain, Cold Intolerance, Constipation.
+Diabetes Mellitus Type 2 has symptoms Increased Thirst, Frequent Urination, Fatigue, Blurred Vision.
+Diabetic Ketoacidosis has symptoms Nausea, Vomiting, Abdominal Pain, Rapid Breathing.
+Hypertension has symptoms Headache, Dizziness, Nosebleeds, Visual Changes.
+Myocardial Infarction (Heart Attack) has symptoms Chest Pain, Shortness of Breath, Sweating, Nausea.
+Angina Pectoris has symptoms Chest Pain, Shortness of Breath, Fatigue, Palpitations.
+Congestive Heart Failure has symptoms Shortness of Breath, Fatigue, Swelling Legs, Persistent Cough.
+Deep Vein Thrombosis has symptoms Leg Pain, Swelling, Redness, Warmth.
+Pulmonary Embolism has symptoms Sudden Shortness of Breath, Chest Pain, Rapid Heart Rate, Coughing Blood.
+Stroke (CVA) has symptoms Facial Droop, Arm Weakness, Speech Difficulty, Confusion.
+Transient Ischemic Attack (TIA) has symptoms Temporary Weakness, Dizziness, Speech Problems, Numbness.
+Parkinson’s Disease has symptoms Tremor, Rigidity, Bradykinesia, Postural Instability.
+Alzheimer’s Disease has symptoms Memory Loss, Mood Changes, Disorientation, Language Difficulty.
+Multiple Sclerosis has symptoms Numbness, Tingling, Vision Problems, Fatigue.
+Epilepsy has symptoms Seizures, Confusion, Staring Spells, Loss of Consciousness.
+Bell’s Palsy has symptoms Facial Weakness, Drooping Mouth, Eye Difficulty, Pain Behind Ear.
+Peripheral Neuropathy has symptoms Numbness, Tingling, Burning Pain, Muscle Weakness.
+Gout has symptoms Joint Pain, Swelling, Redness, Warmth.
+Osteoarthritis has symptoms Joint Pain, Stiffness, Reduced Motion, Swelling.
+Rheumatoid Arthritis has symptoms Joint Pain, Morning Stiffness, Swelling, Fatigue.
+Lupus (SLE) has symptoms Fatigue, Joint Pain, Rash, Photosensitivity.
+Psoriasis has symptoms Scaly Patches, Itching, Redness, Dry Skin.
+Eczema (Dermatitis) has symptoms Itching, Redness, Dry Skin, Blisters.
+Cellulitis has symptoms Redness, Swelling, Pain, Fever.
+Sepsis has symptoms Fever, Rapid Heart Rate, Confusion, Extreme Pain.
+Anaphylaxis has symptoms Difficulty Breathing, Swelling, Rash, Low Blood Pressure.
+Migraine with Aura has symptoms Headache, Light Sensitivity, Visual Disturbances, Nausea.
+Cluster Headache has symptoms Severe One‑Sided Pain, Tearing, Nasal Congestion, Restlessness.
+Chronic Obstructive Pulmonary Disease (COPD) has symptoms Chronic Cough, Sputum Production, Shortness of Breath, Wheezing.
+Acute Bronchitis has symptoms Cough, Chest Discomfort, Fatigue, Sputum.
+Pneumothorax has symptoms Sudden Chest Pain, Shortness of Breath, Rapid Heart Rate, Cough.
